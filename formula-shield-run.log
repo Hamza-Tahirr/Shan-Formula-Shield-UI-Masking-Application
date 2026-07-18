@@ -1,0 +1,25 @@
+
+> formula-shield@1.0.0 dev:full
+> concurrently -k -n WEB,API -c blue,green "npm run dev" "npm run server"
+
+[WEB] 
+[WEB] > formula-shield@1.0.0 dev
+[WEB] > vite
+[WEB] 
+[API] 
+[API] > formula-shield@1.0.0 server
+[API] > node server/index.js
+[API] 
+[API] [Formula Shield Backend] listening on http://localhost:4000  (mode=live)
+[WEB] (node:19660) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+[WEB] (Use `node --trace-deprecation ...` to show where the warning was created)
+[WEB] 
+[WEB]   [32m[1mVITE[22m v8.0.11[39m  [2mready in [0m[1m588[22m[2m[0m ms[22m
+[WEB] 
+[WEB]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[WEB] [2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[API] GET /health 404 145 - 3.502 ms
+[API] GET /api/health 404 149 - 0.854 ms
+[API] GET / 200 84 - 2.084 ms
+[API] GET / 200 84 - 0.947 ms
+[API] GET /favicon.ico 404 150 - 0.380 ms
