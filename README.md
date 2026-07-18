@@ -22,9 +22,14 @@ no direct table/transaction-level access is used or claimed.
 
 ```bash
 npm install
-npm run dev          # http://localhost:5173
+npm run dev          # http://127.0.0.1:5173
+npm run dev:full     # frontend + local backend
 npm run build        # production build to dist/
 ```
+
+The development server, preview server and backend bind to `127.0.0.1` by default, so they
+are not exposed to the LAN or public internet. Only override the bind host and allowed CORS
+origins for an approved, access-controlled deployment.
 
 ## Demo Walkthrough
 
