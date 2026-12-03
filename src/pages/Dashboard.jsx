@@ -85,8 +85,8 @@ export default function Dashboard() {
     <div>
       <PageHeader
         title="Formula Shield ERP Control Tower"
-        subtitle="Secure formula governance, tokenized SAP operations, and controlled end-to-end manufacturing execution."
-        tagline="Real recipe stays protected. Operations execute safely."
+        subtitle="Explore a proposed formula governance and tokenized manufacturing workflow using sample data."
+        tagline="Concept demo: validate the workflow before connecting a production system."
         actions={<Button variant="primary" icon={FileSpreadsheet} onClick={() => nav('/export-center')}>Export Center</Button>}
       />
 
@@ -94,10 +94,10 @@ export default function Dashboard() {
       <div className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
         <StatCard icon={FlaskConical} label="Active Secure Formulas" value={kpi.activeFormulas} sub="Approved BOMs & recipes" onClick={() => nav('/bom-formula')} />
         <StatCard icon={KeyRound} label="Locked Token Mappings" value={kpi.lockedMappings} sub={`${state.tokenMappings.length} total mappings`} onClick={() => nav('/token-registry')} />
-        <StatCard icon={PackageCheck} label="SAP Safe Payloads" value={kpi.payloads} tone="info" sub="Validated exports generated" onClick={() => nav('/export-center')} />
+        <StatCard icon={PackageCheck} label="SAP Safe Payloads" value={kpi.payloads} tone="info" sub="Demo exports generated" onClick={() => nav('/export-center')} />
         <StatCard icon={ShieldCheck} label="Pending Release Gates" value={kpi.pendingGates} tone={kpi.pendingGates ? 'critical' : 'positive'} sub="Orders awaiting 3-way approval" onClick={() => nav('/release-gate')} />
-        <StatCard icon={ScanSearch} label="Leakage Checks Passed" value={kpi.leakagePassed} tone="positive" sub="Zero real-data exposures" onClick={() => nav('/export-center')} />
-        <StatCard icon={ShieldAlert} label="Restricted Access Events" value={kpi.restrictedEvents} tone="critical" sub="Sensitive views & denials logged" onClick={() => nav('/audit-logs')} />
+        <StatCard icon={ScanSearch} label="Leakage Checks Passed" value={kpi.leakagePassed} tone="positive" sub="Simulated check results" onClick={() => nav('/export-center')} />
+        <StatCard icon={ShieldAlert} label="Restricted Access Events" value={kpi.restrictedEvents} tone="critical" sub="Seeded demo events" onClick={() => nav('/audit-logs')} />
       </div>
 
       {/* Phase overview */}

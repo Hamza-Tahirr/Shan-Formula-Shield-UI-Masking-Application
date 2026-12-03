@@ -12,8 +12,8 @@ export const suppliers = [
   {
     id: 'S1',
     realName: 'Supplier Alpha Foods',
-    contact: 'Ayesha Karim · +92 21 3456 7810 · procurement@alphafoods.example',
-    address: 'Plot 14, Korangi Industrial Area, Karachi',
+    contact: 'Demo contact ? procurement@alphafoods.example',
+    address: 'Demo location, Karachi',
     paymentTerms: 'Net 30',
     dummyVendorCode: 'VEN-90012',
     dummyAlias: 'SUPP_X7',
@@ -22,8 +22,8 @@ export const suppliers = [
   {
     id: 'S2',
     realName: 'Supplier Beta Ingredients',
-    contact: 'Daniyal Shah · +92 42 3571 2244 · sales@betaing.example',
-    address: '27-KM Multan Road, Lahore',
+    contact: 'Demo contact ? sales@betaing.example',
+    address: 'Demo location, Lahore',
     paymentTerms: 'Net 45',
     dummyVendorCode: 'VEN-90027',
     dummyAlias: 'SUPP_B4',
@@ -32,8 +32,8 @@ export const suppliers = [
   {
     id: 'S3',
     realName: 'Supplier Gamma Traders',
-    contact: 'Maryam Iqbal · +92 51 2890 1133 · orders@gammatraders.example',
-    address: 'I-9 Industrial Zone, Islamabad',
+    contact: 'Demo contact ? orders@gammatraders.example',
+    address: 'Demo location, Islamabad',
     paymentTerms: 'Net 30',
     dummyVendorCode: 'VEN-90031',
     dummyAlias: 'SUPP_G2',
@@ -42,8 +42,8 @@ export const suppliers = [
   {
     id: 'S4',
     realName: 'Supplier Delta Chemicals',
-    contact: 'Omar Farooq · +92 21 3220 4568 · supply@deltachem.example',
-    address: 'Port Qasim Industrial Estate, Karachi',
+    contact: 'Demo contact ? supply@deltachem.example',
+    address: 'Demo location, Karachi',
     paymentTerms: 'Net 60',
     dummyVendorCode: 'VEN-90044',
     dummyAlias: 'SUPP_D9',
